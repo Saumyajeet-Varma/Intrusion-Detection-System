@@ -39,6 +39,8 @@ Intrusion Detection System/
 
 ```
 
+> Download the data from [Kaggle](https://www.kaggle.com/datasets/galaxyh/kdd-cup-1999-data) and create data folder manually.
+
 ## Tech Stack
 
 | Category | Technologies |
