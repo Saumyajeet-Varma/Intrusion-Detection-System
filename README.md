@@ -68,25 +68,25 @@ Intrusion Detection System/
 ## Results
 
 #### Naive Bayes
-- Train Accuracy: 88.12%, Test Accuracy: 88.10%
+- Train Accuracy: **88.12%**, Test Accuracy: **88.10%**
 - Training Time: 0.5046s, Testing Time: 1.0506s
 
 #### Decision Tree
-- Train Accuracy: 99.39%, Test Accuracy: 99.39%
+- Train Accuracy: **99.39%**, Test Accuracy: **99.39%**
 - Training Time: 0.7707s, Testing Time: 0.0712s
 
 #### Random Forest
-- Train Accuracy: 100.00%, Test Accuracy: 99.97%
+- Train Accuracy: **100.00%**, Test Accuracy: **99.97%**
 - Training Time: 6.2678s, Testing Time: 0.9377s
 
 #### Gradient Boosting
-- Train Accuracy: 99.94%, Test Accuracy: 99.93%
+- Train Accuracy: **99.94%**, Test Accuracy: **99.93%**
 - Training Time: 190.5950s, Testing Time: 3.4333s
 
 #### SVM
-- Train Accuracy: 99.88%, Test Accuracy: 99.87%
+- Train Accuracy: **99.88%**, Test Accuracy: **99.87%**
 - Training Time: 722.5409s, Testing Time: 128.4273s
 
 #### Logistic Regression
-- Train Accuracy: 99.36%, Test Accuracy: 99.37%
+- Train Accuracy: **99.36%**, Test Accuracy: **99.37%**
 - Training Time: 5.5674s, Testing Time: 0.0763s
